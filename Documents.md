@@ -7,4 +7,4 @@
 
 4. [daily scrum ](https://drive.google.com/drive/folders/0BweW1EtfHnrtd1FXek50Qk5HeVk)
 
-5. [weekly meeting](https://stgfinalproject.wordpress.com/week-5/)
+5. [weekly meeting](https://drive.google.com/drive/folders/0Bybkb7YRcL9SZzFRMlYzWnJUdXM)
